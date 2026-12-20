@@ -1,0 +1,26 @@
+seed,shape,comparisons,original_higher,v1_higher
+83111,Rapid peaks,264,237,245
+83111,Mixed,264,183,219
+83111,Sustained rise,264,58,224
+83111,Prolonged rise,264,7,178
+83111,Gradual vs wave,65920,14894,33082
+83117,Rapid peaks,264,241,245
+83117,Mixed,264,194,219
+83117,Sustained rise,264,61,226
+83117,Prolonged rise,264,4,180
+83117,Gradual vs wave,65920,15292,32184
+83137,Rapid peaks,264,241,252
+83137,Mixed,264,198,226
+83137,Sustained rise,264,54,227
+83137,Prolonged rise,264,10,175
+83137,Gradual vs wave,65920,15878,33110
+83143,Rapid peaks,264,238,242
+83143,Mixed,264,178,222
+83143,Sustained rise,264,56,225
+83143,Prolonged rise,264,9,182
+83143,Gradual vs wave,65920,15702,31806
+83159,Rapid peaks,264,239,247
+83159,Mixed,264,192,228
+83159,Sustained rise,264,60,227
+83159,Prolonged rise,264,6,186
+83159,Gradual vs wave,65920,17293,35129
